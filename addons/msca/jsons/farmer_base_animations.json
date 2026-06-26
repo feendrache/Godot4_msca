@@ -19,7 +19,7 @@
 			"create_track": false,
 			"hframes": 8,
 			"vframes": 8,
-			"visible": false,
+			"visible": false
 		},
 		"01body": {
 			"create_track": true,
@@ -46,7 +46,7 @@
 			"create_track": true,
 			"hframes": 8,
 			"vframes": 8,
-			"visible": false,
+			"visible": false
 		},
 		"00undr": {
 			"create_track": true,
@@ -201,8 +201,8 @@
 		"farmer_props": {
 			"create_track": true,
 			"base_spritesheet": "/farmer_base_effects/farmer props 32x32 v00.png",
-			"hframes": 6,
-			"vframes": 6,
+			"hframes": 8,
+			"vframes": 8,
 			"visible": false
 		},
 		"farmer_1h_weapon": {
@@ -262,8 +262,8 @@
 			"create_track": false,
 			"hframes": 16,
 			"vframes": 8,
-			"visible": false,
-		},
+			"visible": false
+		}
 	},
 	"animations": [
 		{
@@ -2918,10 +2918,10 @@
 								false
 							]
 						},
-						"farming_props": {
+						"farmer_props": {
 							"frames": [
-								6,
-								6
+								8,
+								8
 							],
 							"flips": [
 								false
@@ -2977,7 +2977,7 @@
 								false
 							]
 						},
-						"farming_props": {
+						"farmer_props": {
 							"frames": [
 								0,
 								0
@@ -3036,10 +3036,10 @@
 								false
 							]
 						},
-						"farming_props": {
+						"farmer_props": {
 							"frames": [
-								12,
-								12
+								18,
+								18
 							],
 							"flips": [
 								false
@@ -6987,11 +6987,11 @@
 						},
 						"farmer_props": {
 							"frames": [
-								31,
-								31,
-								31,
-								31,
-								31
+								41,
+								41,
+								41,
+								41,
+								41
 							],
 							"offset": [
 								{
@@ -7083,11 +7083,11 @@
 						},
 						"farmer_props": {
 							"frames": [
-								31,
-								31,
-								31,
-								31,
-								31
+								41,
+								41,
+								41,
+								41,
+								41
 							],
 							"flips": [
 								true,
